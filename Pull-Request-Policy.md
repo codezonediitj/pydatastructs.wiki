@@ -6,6 +6,7 @@ The following should be done for any new Pull Request(PR) made to this repositor
 4. If the PR is passing tests and there are no pending reviews then merge the PR, again only for those who have write access.
 
 **When to create a new PR?**
+
 A contributor can only create a new PR for an open issue, not closed ones. However, if an issue is having more than one open PRs, then the best one is kept opened and the rest are closed in its favour. The following are the criteria for determining the best PR,
 
 - Activity - If the author of the PR is active in maintaining the PR then it will be kept above other PRs.
