@@ -6,4 +6,4 @@ Please follow the guidelines given below to propose your ideas for a new data st
 4. **References** - Please include links to the research papers, lecture notes of university, Wikipedia that you have used to study and write the above content. Note that using blog posts, articles written by students will not be considered as a reference. However, using them for understanding is not prohibited. Though final implementation should be based on reliable sources. 
 
 Please join https://gitter.im/codezoned2017/Lobby for asking your doubts and queries related to the repository.
-Note that you can work from **December to February** irrespective of the programs(like KWoC, NWoC, Outreachy) under which you have been working on the project. However, you are not bound to stay after the official deadlines of the programs but we recommend you to. 
+Note that you can work from **December to February** for winter projects and **July to September** for summer projects irrespective of the programs(like KWoC, GSSoC, RGSoC) under which you have been working on the project. However, you are not bound to stay after the official deadlines of the programs but we recommend you to do so. 
