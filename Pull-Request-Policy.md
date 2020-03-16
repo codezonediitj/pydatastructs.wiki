@@ -23,3 +23,5 @@ Some examples of the PRs that can be closed,
 1. The code is in a language other than Python.
 2. No reference to any issues or empty description in the PR.
 3. Having things like driver code in the patch and looks like the contributor is spamming the pull request list.
+4. Having irrelevant commits in the history from some other PR/branch.
+5. Having data structure/algorithm which is already there in the `master`.
