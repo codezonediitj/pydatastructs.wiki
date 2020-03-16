@@ -13,3 +13,7 @@ A contributor can only create a new PR for an open issue, not closed ones. Howev
 - Test Status - If the tests are passing for a PR then that PR will be considered better.
 - Coding Style - If the coding style is along the lines of the current master, then that PR will have higher chances of being kept opened.
 - Recency - The more recent the PR is, the better it is.
+
+**When to close a PR?**
+
+If the reviewers feel that a PR doesn't has any scope of improvements and couldn't be merged even after providing reviews then they can either ask the maintainers to close the PR or they can close such PRs themselves if they have the access to do so.  
