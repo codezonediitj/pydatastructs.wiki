@@ -17,3 +17,9 @@ A contributor can only create a new PR for an open issue, not closed ones. Howev
 #### When to close a PR?
 
 If the reviewers feel that a PR doesn't has any scope of improvements and couldn't be merged even after providing reviews then they can either ask the maintainers to close the PR or they can close such PRs themselves if they have the access to do so.  
+
+Some examples of the PRs that can be closed,
+
+1. The code is in a language other than Python.
+2. No reference to any issues or empty description in the PR.
+3. Having things like driver code in the patch and looks like the contributor is spamming the pull request list.
