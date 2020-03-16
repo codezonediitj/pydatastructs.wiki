@@ -5,7 +5,7 @@ The following should be done for any new Pull Request(PR) made to this repositor
 3. Wait period - Wait for the author to respond to the reviews. If they don't respond for continuously two weeks then attach a `Please take over` label to that PR.
 4. If the PR is passing tests and there are no pending reviews then merge the PR, again only for those who have write/triage permissions.
 
-**When to create a new PR?**
+#### When to create a new PR?
 
 A contributor can only create a new PR for an open issue, not closed ones. However, if an issue is having more than one open PRs, then the best one is kept opened and the rest are closed in its favour. The following are the criteria for determining the best PR,
 
@@ -14,6 +14,6 @@ A contributor can only create a new PR for an open issue, not closed ones. Howev
 - Coding Style - If the coding style is along the lines of the current master, then that PR will have higher chances of being kept opened.
 - Recency - The more recent the PR is, the better it is.
 
-**When to close a PR?**
+#### When to close a PR?
 
 If the reviewers feel that a PR doesn't has any scope of improvements and couldn't be merged even after providing reviews then they can either ask the maintainers to close the PR or they can close such PRs themselves if they have the access to do so.  
