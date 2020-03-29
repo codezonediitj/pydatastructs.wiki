@@ -1,6 +1,6 @@
 We will follow the steps given below for any new data structure that is to be added,
 
-1. **Use cases and API design** - We will start with some use cases of the data structure to be added and then some APIs will be proposed. The discussion will move from specific to generic cases and will be done in a new issue.
+1. **Use cases and API design** - We will start with some use cases of the data structure/algorithm to be added and then some APIs will be proposed. The discussion will move from specific to generic cases and will be done in a new issue.
 For example the API design of disjoint set data structure on the basis of https://en.wikipedia.org/wiki/Disjoint-set_data_structure can be describe as follows,
 
 ```
