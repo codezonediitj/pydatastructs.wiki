@@ -37,4 +37,21 @@ The data structures and algorithms listed below, should be added before we go fo
 
 1. Radix Tree
 2. Suffix Tree
-3. Trie 
+3. Trie
+
+### Graphs
+
+1. Bellman–Ford algorithm
+2. Edmonds–Karp algorithm
+3. Edmonds' algorithm
+4. Blossom algorithm
+5. FKT algorithm
+6. Floyd–Warshall algorithm
+7. Fringe search
+8. Ford–Fulkerson algorithm
+9. Hopcroft–Karp algorithm
+10. Karger's algorithm
+11. Parallel all-pairs shortest path algorithm
+12. Stoer–Wagner algorithm
+13. Shortest Path Faster Algorithm
+14. Topological sorting(Kahn's and parallel algorithms)
