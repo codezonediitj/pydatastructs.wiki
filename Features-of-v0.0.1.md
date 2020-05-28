@@ -25,7 +25,6 @@ The data structures and algorithms listed below, should be added before we go fo
 **Multi-way Trees**
 
 1. Ternary Tree
-2. Fenwick Tree
 
 **Space Partitioning Trees**
 
@@ -55,3 +54,14 @@ The data structures and algorithms listed below, should be added before we go fo
 12. Stoer–Wagner algorithm
 13. Shortest Path Faster Algorithm
 14. Topological sorting(Kahn's and parallel algorithms)
+
+### Linear Data Structures
+
+1. Skip list
+2. Counting sort
+3. Radix sort
+4. Bucket sort
+
+### Miscellaneous Data Structures
+
+1. Fenwick Tree 
