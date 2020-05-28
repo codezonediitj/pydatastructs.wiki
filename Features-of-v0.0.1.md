@@ -1,0 +1,40 @@
+`0.0.1` will be the first release of `pydatastructs`. 
+
+The data structures and algorithms listed below, should be added before we go for our first release. The list doesn't contain what's already there in `master` before this page was created.
+
+### Trees
+
+**Binary Trees**
+
+1. AA Tree
+2. Conc-tree list
+3. Red-black tree
+4. Weak AVL Trees
+5. Weight-balanced Binary Trees.
+
+**B-Trees**
+
+1. B-Tree
+2. B+-Tree
+3. 2-3-4 Tree
+
+**Heap**
+
+1. Weak Heap
+
+**Multi-way Trees**
+
+1. Ternary Tree
+2. Fenwick Tree
+
+**Space Partitioning Trees**
+
+1. Interval Tree
+2. Range Tree
+3. K-d Tree
+
+**Miscellaneous Trees**
+
+1. Radix Tree
+2. Suffix Tree
+3. Trie 
