@@ -58,9 +58,8 @@ The data structures and algorithms listed below, should be added before we go fo
 ### Linear Data Structures
 
 1. Skip list
-2. Counting sort
-3. Radix sort
-4. Bucket sort
+2. Radix sort
+3. Bucket sort
 
 ### Miscellaneous Data Structures
 
