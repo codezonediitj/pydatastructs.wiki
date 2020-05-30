@@ -45,7 +45,6 @@ The data structures and algorithms listed below, should be added before we go fo
 * Blossom algorithm
 * FKT algorithm
 * Floyd–Warshall algorithm
-* Fringe search
 * Ford–Fulkerson algorithm
 * Hopcroft–Karp algorithm
 * Karger's algorithm
