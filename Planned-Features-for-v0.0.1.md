@@ -51,7 +51,6 @@ The data structures and algorithms listed below, should be added before we go fo
 * Parallel all-pairs shortest path algorithm
 * Stoer–Wagner algorithm
 * Shortest Path Faster Algorithm
-* Topological sorting(Kahn's and parallel algorithms)
 
 ### Linear Data Structures
 
