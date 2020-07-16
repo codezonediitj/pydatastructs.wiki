@@ -8,7 +8,6 @@ The data structures and algorithms listed below, should be added before we go fo
 
 * AA Tree
 * Conc-tree list
-* Red-black tree
 * Weak AVL Trees
 * Weight-balanced Binary Trees.
 
