@@ -4,38 +4,21 @@ The data structures and algorithms listed below, should be added before we go fo
 
 ### Trees
 
-**Binary Trees**
-
-* AA Tree
-* Conc-tree list
-* Weak AVL Trees
-* Weight-balanced Binary Trees.
-
 **B-Trees**
 
 * B-Tree
-* B+-Tree
-* 2-3-4 Tree
 
-**Heap**
+**Strings**
 
-* Weak Heap
-
-**Multi-way Trees**
-
-* Ternary Tree
+* Trie
+* Raddix Tree
+* Suffix Tree
+* KMP
 
 **Space Partitioning Trees**
 
 * Interval Tree
 * Range Tree
-* K-d Tree
-
-**Miscellaneous Trees**
-
-* Radix Tree
-* Suffix Tree
-* Trie
 
 ### Graphs
 
@@ -54,8 +37,6 @@ The data structures and algorithms listed below, should be added before we go fo
 ### Linear Data Structures
 
 * Skip list
-* Radix sort
-* Bucket sort
 
 ### Miscellaneous Data Structures
 
