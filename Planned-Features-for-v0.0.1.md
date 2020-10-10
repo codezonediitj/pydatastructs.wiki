@@ -10,7 +10,6 @@ The data structures and algorithms listed below, should be added before we go fo
 
 **Strings**
 
-* Trie
 * Raddix Tree
 * Suffix Tree
 * KMP
