@@ -25,7 +25,6 @@ The data structures and algorithms listed below, should be added before we go fo
 * Edmonds' algorithm
 * Blossom algorithm
 * FKT algorithm
-* Floyd–Warshall algorithm
 * Ford–Fulkerson algorithm
 * Hopcroft–Karp algorithm
 * Karger's algorithm
