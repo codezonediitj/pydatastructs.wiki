@@ -4,10 +4,6 @@ The data structures and algorithms listed below, should be added before we go fo
 
 ### Trees
 
-**B-Trees**
-
-* B-Tree
-
 **Strings**
 
 * Raddix Tree
