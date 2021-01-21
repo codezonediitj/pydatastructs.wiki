@@ -31,4 +31,4 @@ The data structures and algorithms listed below, should be added before we go fo
 ### Miscellaneous Data Structures
 
 * Fenwick Tree
-* Sorted multiset (set having multiple elements with same keys)
+* Sorted multiset (set having multiple elements with same keys and is always sorted)
