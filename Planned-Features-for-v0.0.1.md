@@ -28,10 +28,7 @@ The data structures and algorithms listed below, should be added before we go fo
 * Stoer–Wagner algorithm
 * Shortest Path Faster Algorithm
 
-### Linear Data Structures
-
-* Skip list
-
 ### Miscellaneous Data Structures
 
-* Fenwick Tree 
+* Fenwick Tree
+* Sorted multiset (set having multiple elements with same keys)
