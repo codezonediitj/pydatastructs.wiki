@@ -11,12 +11,5 @@ The data structures and algorithms listed below, should be added before we go fo
 ### Graphs
 
 * Edmonds–Karp algorithm
-* Edmonds' algorithm
-* Blossom algorithm
-* FKT algorithm
-* Ford–Fulkerson algorithm
-* Hopcroft–Karp algorithm
-* Karger's algorithm
 * Parallel all-pairs shortest path algorithm
-* Stoer–Wagner algorithm
 * Shortest Path Faster Algorithm
