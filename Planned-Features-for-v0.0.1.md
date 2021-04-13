@@ -6,14 +6,7 @@ The data structures and algorithms listed below, should be added before we go fo
 
 **Strings**
 
-* Raddix Tree
-* Suffix Tree
 * KMP
-
-**Space Partitioning Trees**
-
-* Interval Tree
-* Range Tree
 
 ### Graphs
 
@@ -27,8 +20,3 @@ The data structures and algorithms listed below, should be added before we go fo
 * Parallel all-pairs shortest path algorithm
 * Stoer–Wagner algorithm
 * Shortest Path Faster Algorithm
-
-### Miscellaneous Data Structures
-
-* Fenwick Tree
-* Sorted multiset (set having multiple elements with same keys and is always sorted)
