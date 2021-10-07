@@ -6,10 +6,10 @@ The data structures and algorithms listed below, should be added before we go fo
 
 **Strings**
 
+* Robin-Karp
 * KMP
 
-### Graphs
+### Miscellaneous
 
-* Edmonds–Karp algorithm
-* Parallel all-pairs shortest path algorithm
-* Shortest Path Faster Algorithm
+* Range-Minimum-Query (Sparse Table)
+* Previous/Next Permutation
