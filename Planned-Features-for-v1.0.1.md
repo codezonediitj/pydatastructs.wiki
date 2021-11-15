@@ -4,3 +4,9 @@ The data structures and algorithms listed below, should be added before we go fo
 
 ### Bioinformatics Algorithms
 1. Needleman–Wunsch algorithm
+2. Smith–Waterman algorithm
+3. Hirschberg's algorithm
+
+### Backends
+
+1. Implementing C++ backend for all the APIs
