@@ -8,7 +8,7 @@ This wiki documents the process of setting up conda environment for working on P
 4. Now, run, `conda create -n pyds python=3.8`. It will list a set of packages that will be installed in your new environment. Type `yes` when it asks for your approval.
 5. Run, `conda activate pyds`. Finally, you are inside your environment for pydatastructs.
 6. Change your directory to the path where you have cloned `pydatastructs` project. Make sure that you have activated the `pyds` environment.
-7. Now execute, `pip install -e requirements.txt` and `pip install -r docs/requirements.txt`, one after the other.
+7. Now execute, `pip install -r requirements.txt` and `pip install -r docs/requirements.txt`, one after the other.
 8. Now, install pydatastructs in development mode using, `pip install -e .`.
 9. Run the tests, `pytest --doctest-modules --cov=./ --cov-report=html`. They should pass in a matter of seconds.
 10. Build the docs using, `sphinx-build -b html docs/source/ docs/build/html`. There will be a lot of warnings which you can safely ignore. Go inside, `docs/build/html` and open the `index.html` file in your preferred browser.
