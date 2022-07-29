@@ -1,4 +1,4 @@
-We have the following policy for working on issues,
+We have the following policy for working on issues (not a strict one, just some guidelines to keep in mind if the project is too active),
 
 1. **No Assignment of Issues** - Issues are not assigned to contributors because we believe that concrete work matters more than a trivial assignment. Whenever a contributor makes a PR for an issue then that PR is linked with the issue and it reflects in the `Assignee` section of the issue tracker.
 
