@@ -1,4 +1,4 @@
-Following are the latest project ideas for GSoC. Students are requested to discuss before applying. Discussing via email (gdp.1807@gmail.com) would be the best.
+Following are the latest project ideas for GSoC. Students are requested to discuss before applying. Discussing via email (gdp.1807@gmail.com and anutosh.bhat.21@gmail.com) would be the best.
 
 
 1. [Add C++ backend for all the trees present in `binary_trees.py`](https://github.com/codezonediitj/pydatastructs/issues/550), [Porting `stack.py` to C++ backend](https://github.com/codezonediitj/pydatastructs/issues/511)
