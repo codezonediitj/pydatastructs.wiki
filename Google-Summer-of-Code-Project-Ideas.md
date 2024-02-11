@@ -9,7 +9,7 @@ Following are the latest project ideas for GSoC. Students are requested to discu
 
 2. [Alternatives to `unordered_map`, `unordered_set` for C++ backend](https://github.com/codezonediitj/pydatastructs/issues/438)
 
-**Project Length** - 90 hours
+**Project Length** - 175 hours
 
 **Mentors** - @czgdp1807, @anutosh491
 
